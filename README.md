@@ -131,7 +131,7 @@ If you use this code in your research, please cite the accompanying paper and th
   author  = {Pushkin, Anton},
   title   = {{FwCC: An FRB--Galaxy Cross-Correlation Pipeline and its
              Application to CHIME/FRB and DESI DR1}},
-  journal = {The Astrophysical Journal},
+  journal = {MNRAS},
   year    = {2026},
   note    = {Submitted; arXiv preprint forthcoming}
 }
