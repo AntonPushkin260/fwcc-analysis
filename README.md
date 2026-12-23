@@ -6,7 +6,7 @@
 [![arXiv](https://img.shields.io/badge/arXiv-coming%20soon-lightgrey.svg)]()
 [![MNRAS](https://img.shields.io/badge/MNRAS-submitted%20Dec%202026-blue.svg)](https://academic.oup.com/mnras)
 
-> **Status:** Accompanying code for the manuscript *"FwCC: An FRB–Galaxy Cross-Correlation Pipeline and its Application to CHIME/FRB and DESI DR1"* by Anton Pushkin, submitted to **Monthly Notices of the Royal Astronomical Society** (MNRAS). A preprint will be posted on **arXiv (astro-ph.CO)** within a few days. This software release is archived on Zenodo at [10.5281/zenodo.22725659](https://doi.org/10.5281/zenodo.22725659).
+> **Status:** Accompanying code for the manuscript *"FwCC: An FRB–Galaxy Cross-Correlation Pipeline and its Application to CHIME/FRB and DESI DR1"* by Anton Pushkin, submitted to **Monthly Notices of the Royal Astronomical Society** (MNRAS). This software release is archived on Zenodo at [10.5281/zenodo.22725659](https://doi.org/10.5281/zenodo.22725659).
 
 ---
 
