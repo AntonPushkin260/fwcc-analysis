@@ -11,8 +11,7 @@ and DESI DR1 tracers.
 
 Reference:
     Pushkin, A. 2026, "FwCC: An FRB-Galaxy Cross-Correlation Pipeline
-    and its Application to CHIME/FRB and DESI DR1", ApJ (submitted).
-    arXiv: [to be added]
+    and its Application to CHIME/FRB and DESI DR1", MNRAS (submitted).
 
 Key Features:
     - Event-weighted DM map construction
