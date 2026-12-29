@@ -1680,7 +1680,7 @@ class FwCCPipeline_v52_0:
         eigvals = eigvals[idx]
         eigvecs = eigvecs[:, idx]
         
-        keep_mask = eigvals > 1e-3 * eigvals.max()
+        keep_mask = eigvals > 1e-5 * eigvals.max()
         if not np.any(keep_mask):
             keep_mask[0] = True
         
