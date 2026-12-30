@@ -47,7 +47,7 @@ references:
         given-names: Anton
         orcid: "https://orcid.org/0009-0006-3154-4168"
     year: 2026
-    journal: "The Astrophysical Journal"
+    journal: "MNRAS"
     notes: "Submitted; arXiv preprint forthcoming"
   
   - type: software
