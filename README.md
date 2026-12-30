@@ -8,6 +8,8 @@
 
 > **Status:** Accompanying code for the manuscript *"FwCC: An FRB–Galaxy Cross-Correlation Pipeline and its Application to CHIME/FRB and DESI DR1"* by Anton Pushkin, submitted to **Monthly Notices of the Royal Astronomical Society** (MNRAS). This software release is archived on Zenodo at [10.5281/zenodo.22725659](https://doi.org/10.5281/zenodo.22725659).
 
+> FwCC is available on PyPI:
+> [![PyPI](https://img.shields.io/pypi/v/fwcc)](https://pypi.org/project/fwcc/)
 ---
 
 ## Overview
@@ -189,4 +191,4 @@ Independent Researcher
  - [ORCID](https://orcid.org/0009-0006-3154-4168): 0009-0006-3154-4168
  - GitHub: github.com/AntonPushkin260
 
-Last updated: December 2, 2026
+Last updated: December 30, 2026
